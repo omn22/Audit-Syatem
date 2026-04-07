@@ -1,0 +1,15 @@
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\bin\Debug\net8.0\AuditSystem.Application.deps.json
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\bin\Debug\net8.0\AuditSystem.Application.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\bin\Debug\net8.0\AuditSystem.Application.pdb
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\bin\Debug\net8.0\AuditSystem.Domain.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\bin\Debug\net8.0\AuditSystem.Domain.pdb
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.csproj.AssemblyReference.cache
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.AssemblyInfoInputs.cache
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.AssemblyInfo.cs
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSys.F5342990.Up2Date
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\refint\AuditSystem.Application.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\AuditSystem.Application.pdb
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Application\obj\Debug\net8.0\ref\AuditSystem.Application.dll

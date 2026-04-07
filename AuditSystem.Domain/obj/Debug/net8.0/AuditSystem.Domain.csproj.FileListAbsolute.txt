@@ -1,0 +1,11 @@
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\bin\Debug\net8.0\AuditSystem.Domain.deps.json
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\bin\Debug\net8.0\AuditSystem.Domain.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\bin\Debug\net8.0\AuditSystem.Domain.pdb
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.AssemblyInfo.cs
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\refint\AuditSystem.Domain.dll
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\AuditSystem.Domain.pdb
+C:\Users\omnia\Desktop\chat\AuditSystem\AuditSystem.Domain\obj\Debug\net8.0\ref\AuditSystem.Domain.dll
