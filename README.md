@@ -99,4 +99,3 @@ Contributions are welcome! Please feel free to fork the repository, make your ch
 
 ## License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details. (Note: A `LICENSE` file was not provided in the archive, this is a placeholder.)"))
